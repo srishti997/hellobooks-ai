@@ -1,10 +1,10 @@
-# 📒 Hellobooks AI — Accounting Q&A Assistant
+#  Hellobooks AI — Accounting Q&A Assistant
 
 > An AI-powered bookkeeping assistant built with RAG (Retrieval-Augmented Generation), FAISS vector search, local sentence embeddings, and Anthropic Claude as the LLM.
 
 ---
 
-## 🧠 Architecture Overview
+##  Architecture Overview
 
 ```
 User Question
@@ -38,7 +38,7 @@ User Question
 
 ---
 
-## 📁 Project Structure
+##  Project Structure
 
 ```
 hellobooks/
@@ -65,7 +65,7 @@ hellobooks/
 
 ---
 
-## 🗂️ Knowledge Base Topics
+##  Knowledge Base Topics
 
 | File | Topic |
 |------|-------|
@@ -80,7 +80,7 @@ hellobooks/
 
 ---
 
-## ⚙️ Tech Stack
+##  Tech Stack
 
 | Component | Technology |
 |-----------|-----------|
@@ -93,7 +93,7 @@ hellobooks/
 
 ---
 
-## 🚀 Setup & Running
+##  Setup & Running
 
 ### Prerequisites
 - Python 3.11+
@@ -161,7 +161,7 @@ Once running, you'll see an interactive prompt:
 ```
 You: What is the difference between accounts payable and accounts receivable?
 
-📚 Hellobooks AI Answer
+Hellobooks AI Answer
 ────────────────────────────────────────
 Accounts Payable (AP) represents money your business OWES to suppliers...
 Accounts Receivable (AR) represents money owed TO your business by customers...
@@ -178,7 +178,7 @@ Accounts Receivable (AR) represents money owed TO your business by customers...
 
 ---
 
-## 🏗️ How the RAG Pipeline Works
+##  How the RAG Pipeline Works
 
 1. **Document Loading** (`src/knowledge_base.py`): Markdown files are loaded and split into chunks at H2 section boundaries for fine-grained retrieval.
 
@@ -194,7 +194,7 @@ Accounts Receivable (AR) represents money owed TO your business by customers...
 
 ---
 
-## 🧪 Example Questions to Try
+##  Example Questions to Try
 
 - What is double-entry bookkeeping?
 - How do I read a balance sheet?
@@ -207,7 +207,7 @@ Accounts Receivable (AR) represents money owed TO your business by customers...
 
 ---
 
-## 📈 Extending the Project
+##  Extending the Project
 
 - **Add more documents**: Drop additional `.md` files into `knowledge_base/` and delete `.cache/` to trigger a rebuild.
 - **Swap the LLM**: Change `CLAUDE_MODEL` in `src/rag_engine.py` or replace with OpenAI/Gemini client.
@@ -217,7 +217,7 @@ Accounts Receivable (AR) represents money owed TO your business by customers...
 
 ---
 
-## 📄 License
+##  License
 
 MIT License — free to use, modify, and distribute.
 
